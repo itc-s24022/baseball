@@ -1,0 +1,22 @@
+[
+  {
+    "month": 11,
+    "date": 1,
+    "games": [
+      {
+        "team": "ソ vs 神",
+        "result": "未定"
+      }
+    ]
+  },
+  {
+    "month": 11,
+    "date": 2,
+    "games": [
+      {
+        "team": "ソ vs 神",
+        "result": "未定"
+      }
+    ]
+  }
+]

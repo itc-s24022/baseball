@@ -1,0 +1,732 @@
+[
+  {
+    "month": 9,
+    "date": 2,
+    "games": [
+      {
+        "team": "巨 vs ヤ",
+        "result": "4 - 1"
+      },
+      {
+        "team": "中 vs 神",
+        "result": "3 - 5"
+      },
+      {
+        "team": "広 vs デ",
+        "result": "5 - 8"
+      },
+      {
+        "team": "楽 vs 西",
+        "result": "0 - 2"
+      },
+      {
+        "team": "ロ vs 日",
+        "result": "6 - 8"
+      },
+      {
+        "team": "ソ vs オ",
+        "result": "2 - 1"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 3,
+    "games": [
+      {
+        "team": "巨 vs ヤ",
+        "result": "5 - 3"
+      },
+      {
+        "team": "中 vs 神",
+        "result": "5 - 2"
+      },
+      {
+        "team": "広 vs デ",
+        "result": "2 - 1"
+      },
+      {
+        "team": "楽 vs 西",
+        "result": "6 - 11"
+      },
+      {
+        "team": "ロ vs 日",
+        "result": "2 - 1"
+      },
+      {
+        "team": "ソ vs オ",
+        "result": "7 - 1"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 4,
+    "games": [
+      {
+        "team": "巨 vs ヤ",
+        "result": "1 - 12"
+      },
+      {
+        "team": "中 vs 神",
+        "result": "5 - 7"
+      },
+      {
+        "team": "広 vs デ",
+        "result": "0 - 1"
+      },
+      {
+        "team": "ロ vs 日",
+        "result": "2 - 9"
+      },
+      {
+        "team": "ソ vs オ",
+        "result": "8 - 0"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 5,
+    "games": [
+      {
+        "team": "デ vs ヤ",
+        "result": "7 - 6"
+      },
+      {
+        "team": "中 vs 巨",
+        "result": "1 - 0"
+      },
+      {
+        "team": "神 vs 広",
+        "result": "6 - 1"
+      },
+      {
+        "team": "西 vs ロ",
+        "result": "5 - 3"
+      },
+      {
+        "team": "オ vs 日",
+        "result": "2 - 0"
+      },
+      {
+        "team": "ソ vs 楽",
+        "result": "11 - 0"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 6,
+    "games": [
+      {
+        "team": "デ vs ヤ",
+        "result": "2 - 3"
+      },
+      {
+        "team": "中 vs 巨",
+        "result": "4 - 5"
+      },
+      {
+        "team": "神 vs 広",
+        "result": "4 - 1"
+      },
+      {
+        "team": "西 vs ロ",
+        "result": "4 - 0"
+      },
+      {
+        "team": "オ vs 日",
+        "result": "3 - 1"
+      },
+      {
+        "team": "ソ vs 楽",
+        "result": "2 - 1"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 7,
+    "games": [
+      {
+        "team": "デ vs ヤ",
+        "result": "3 - 2"
+      },
+      {
+        "team": "中 vs 巨",
+        "result": "3 - 6"
+      },
+      {
+        "team": "神 vs 広",
+        "result": "2 - 0"
+      },
+      {
+        "team": "西 vs ロ",
+        "result": "2 - 4"
+      },
+      {
+        "team": "オ vs 日",
+        "result": "3 - 2"
+      },
+      {
+        "team": "ソ vs 楽",
+        "result": "2 - 4"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 8,
+    "games": [
+      {
+        "team": "ロ vs オ",
+        "result": "4 - 2"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 9,
+    "games": [
+      {
+        "team": "巨 vs 広",
+        "result": "6 - 4"
+      },
+      {
+        "team": "ヤ vs 中",
+        "result": "3 - 2"
+      },
+      {
+        "team": "神 vs デ",
+        "result": "0 - 3"
+      },
+      {
+        "team": "日 vs ソ",
+        "result": "7 - 4"
+      },
+      {
+        "team": "楽 vs 西",
+        "result": "6 - 5"
+      },
+      {
+        "team": "ロ vs オ",
+        "result": "3 - 7"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 10,
+    "games": [
+      {
+        "team": "巨 vs 広",
+        "result": "4 - 3"
+      },
+      {
+        "team": "ヤ vs 中",
+        "result": "3 - 6"
+      },
+      {
+        "team": "神 vs デ",
+        "result": "1 - 6"
+      },
+      {
+        "team": "楽 vs 西",
+        "result": "* - *"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 11,
+    "games": [
+      {
+        "team": "巨 vs 広",
+        "result": "2 - 3"
+      },
+      {
+        "team": "ヤ vs 中",
+        "result": "6 - 5"
+      },
+      {
+        "team": "神 vs デ",
+        "result": "2 - 0"
+      },
+      {
+        "team": "日 vs オ",
+        "result": "10 - 4"
+      },
+      {
+        "team": "ロ vs ソ",
+        "result": "9 - 1"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 12,
+    "games": [
+      {
+        "team": "ヤ vs デ",
+        "result": "2 - 10"
+      },
+      {
+        "team": "広 vs 中",
+        "result": "9 - 0"
+      },
+      {
+        "team": "日 vs 西",
+        "result": "3 - 7"
+      },
+      {
+        "team": "楽 vs ロ",
+        "result": "6 - 3"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 13,
+    "games": [
+      {
+        "team": "巨 vs 神",
+        "result": "11 - 10"
+      },
+      {
+        "team": "ヤ vs デ",
+        "result": "2 - 6"
+      },
+      {
+        "team": "広 vs 中",
+        "result": "5 - 0"
+      },
+      {
+        "team": "日 vs 西",
+        "result": "5 - 4"
+      },
+      {
+        "team": "楽 vs ロ",
+        "result": "4 - 6"
+      },
+      {
+        "team": "オ vs ソ",
+        "result": "1 - 2"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 14,
+    "games": [
+      {
+        "team": "デ vs 巨",
+        "result": "9 - 7"
+      },
+      {
+        "team": "神 vs 中",
+        "result": "0 - 1"
+      },
+      {
+        "team": "広 vs ヤ",
+        "result": "6 - 8"
+      },
+      {
+        "team": "日 vs 西",
+        "result": "4 - 3"
+      },
+      {
+        "team": "楽 vs ロ",
+        "result": "5 - 1"
+      },
+      {
+        "team": "オ vs ソ",
+        "result": "3 - 4"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 15,
+    "games": [
+      {
+        "team": "デ vs 巨",
+        "result": "3 - 0"
+      },
+      {
+        "team": "神 vs 中",
+        "result": "6 - 2"
+      },
+      {
+        "team": "広 vs ヤ",
+        "result": "6 - 2"
+      },
+      {
+        "team": "日 vs 西",
+        "result": "12 - 5"
+      },
+      {
+        "team": "楽 vs ロ",
+        "result": "5 - 4"
+      },
+      {
+        "team": "オ vs ソ",
+        "result": "0 - 5"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 16,
+    "games": [
+      {
+        "team": "オ vs ロ",
+        "result": "7 - 3"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 17,
+    "games": [
+      {
+        "team": "ヤ vs 巨",
+        "result": "2 - 4"
+      },
+      {
+        "team": "中 vs デ",
+        "result": "0 - 1"
+      },
+      {
+        "team": "広 vs 神",
+        "result": "1 - 6"
+      },
+      {
+        "team": "楽 vs 日",
+        "result": "3 - 2"
+      },
+      {
+        "team": "オ vs ロ",
+        "result": "1 - 2"
+      },
+      {
+        "team": "ソ vs 西",
+        "result": "11 - 8"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 18,
+    "games": [
+      {
+        "team": "ヤ vs 巨",
+        "result": "5 - 0"
+      },
+      {
+        "team": "中 vs デ",
+        "result": "4 - 7"
+      },
+      {
+        "team": "広 vs 神",
+        "result": "2 - 7"
+      },
+      {
+        "team": "西 vs オ",
+        "result": "2 - 1"
+      },
+      {
+        "team": "ロ vs 楽",
+        "result": "7 - 0"
+      },
+      {
+        "team": "ソ vs 日",
+        "result": "3 - 2"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 19,
+    "games": [
+      {
+        "team": "巨 vs 広",
+        "result": "5 - 4"
+      },
+      {
+        "team": "中 vs ヤ",
+        "result": "2 - 6"
+      },
+      {
+        "team": "神 vs デ",
+        "result": "4 - 0"
+      },
+      {
+        "team": "楽 vs 西",
+        "result": "1 - 4"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 20,
+    "games": [
+      {
+        "team": "巨 vs 広",
+        "result": "3 - 1"
+      },
+      {
+        "team": "中 vs ヤ",
+        "result": "3 - 0"
+      },
+      {
+        "team": "神 vs デ",
+        "result": "1 - 4"
+      },
+      {
+        "team": "日 vs ロ",
+        "result": "8 - 7"
+      },
+      {
+        "team": "楽 vs 西",
+        "result": "2 - 1"
+      },
+      {
+        "team": "ソ vs オ",
+        "result": "4 - 5"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 21,
+    "games": [
+      {
+        "team": "ヤ vs 神",
+        "result": "8 - 1"
+      },
+      {
+        "team": "デ vs 広",
+        "result": "7 - 2"
+      },
+      {
+        "team": "中 vs 巨",
+        "result": "5 - 2"
+      },
+      {
+        "team": "日 vs ロ",
+        "result": "7 - 2"
+      },
+      {
+        "team": "楽 vs 西",
+        "result": "2 - 8"
+      },
+      {
+        "team": "ソ vs オ",
+        "result": "1 - 2"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 22,
+    "games": [
+      {
+        "team": "ヤ vs 神",
+        "result": "3 - 2"
+      },
+      {
+        "team": "日 vs ロ",
+        "result": "0 - 2"
+      },
+      {
+        "team": "ソ vs オ",
+        "result": "0 - 1"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 23,
+    "games": [
+      {
+        "team": "ヤ vs 中",
+        "result": "0 - 3"
+      },
+      {
+        "team": "デ vs 神",
+        "result": "2 - 2"
+      },
+      {
+        "team": "広 vs 巨",
+        "result": "5 - 0"
+      },
+      {
+        "team": "日 vs 楽",
+        "result": "0 - 7"
+      },
+      {
+        "team": "ロ vs 西",
+        "result": "1 - 0"
+      },
+      {
+        "team": "ソ vs オ",
+        "result": "0 - 1"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 24,
+    "games": [
+      {
+        "team": "楽 vs ソ",
+        "result": "3 - 8"
+      },
+      {
+        "team": "ロ vs 西",
+        "result": "5 - 0"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 25,
+    "games": [
+      {
+        "team": "楽 vs ソ",
+        "result": "0 - 6"
+      },
+      {
+        "team": "西 vs 日",
+        "result": "5 - 4"
+      },
+      {
+        "team": "オ vs ロ",
+        "result": "4 - 6"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 26,
+    "games": [
+      {
+        "team": "ヤ vs 広",
+        "result": "11 - 1"
+      },
+      {
+        "team": "デ vs 巨",
+        "result": "5 - 4"
+      },
+      {
+        "team": "神 vs 中",
+        "result": "6 - 2"
+      },
+      {
+        "team": "楽 vs ソ",
+        "result": "3 - 4"
+      },
+      {
+        "team": "西 vs 日",
+        "result": "5 - 8"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 27,
+    "games": [
+      {
+        "team": "ヤ vs 広",
+        "result": "3 - 1"
+      },
+      {
+        "team": "デ vs 巨",
+        "result": "8 - 9"
+      },
+      {
+        "team": "神 vs 中",
+        "result": "3 - 5"
+      },
+      {
+        "team": "西 vs ソ",
+        "result": "1 - 4"
+      },
+      {
+        "team": "ロ vs 日",
+        "result": "0 - 2"
+      },
+      {
+        "team": "オ vs 楽",
+        "result": "2 - 0"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 28,
+    "games": [
+      {
+        "team": "ヤ vs 巨",
+        "result": "4 - 4"
+      },
+      {
+        "team": "広 vs デ",
+        "result": "2 - 10"
+      },
+      {
+        "team": "神 vs 中",
+        "result": "2 - 4"
+      },
+      {
+        "team": "西 vs ソ",
+        "result": "1 - 4"
+      },
+      {
+        "team": "ロ vs 日",
+        "result": "3 - 4"
+      },
+      {
+        "team": "オ vs 楽",
+        "result": "10 - 5"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 29,
+    "games": [
+      {
+        "team": "西 vs ロ",
+        "result": "2 - 0"
+      },
+      {
+        "team": "オ vs 楽",
+        "result": "4 - 0"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "date": 30,
+    "games": [
+      {
+        "team": "巨 vs 中",
+        "result": "4 - 2"
+      },
+      {
+        "team": "デ vs ヤ",
+        "result": "4 - 5"
+      },
+      {
+        "team": "ロ vs 楽",
+        "result": "1 - 2"
+      },
+      {
+        "team": "ソ vs 日",
+        "result": "1 - 2"
+      }
+    ]
+  }
+]
